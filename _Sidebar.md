@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Installation]]
+* [[Installation|Install the app]]
 * [[Getting-Started|Getting Started]]
 * [[Features]]
 * [[Data-and-Privacy|Data and Privacy]]
