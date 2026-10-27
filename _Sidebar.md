@@ -1,0 +1,7 @@
+* [[Home]]
+* [[Installation]]
+* [[Getting-Started|Getting Started]]
+* [[Features]]
+* [[Data-and-Privacy|Data and Privacy]]
+* [[Troubleshooting]]
+* [[Developer-Guide|Developer Guide]]
