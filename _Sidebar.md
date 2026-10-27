@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Installation|Install the app]]
-* [[Getting-Started|Getting Started]]
+* [[Getting-Started|Sync wishes for the first time]]
 * [[Features]]
 * [[Data-and-Privacy|Data and Privacy]]
 * [[Troubleshooting]]
